@@ -1,4 +1,4 @@
-# bump: socket2-version /SOCKET2_VERSION="(.*)"/ https://github.com/|*
+# bump: socket2-version /SOCKET2_VERSION="(.*)"/ https://github.com/rust-lang/socket2.git|*
 SOCKET2_VERSION="0.6.5"
 
 #
