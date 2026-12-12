@@ -1,5 +1,5 @@
 # bump: socket2-version /SOCKET2_VERSION="(.*)"/ https://github.com/rust-lang/socket2.git|*
-SOCKET2_VERSION="0.6.5"
+SOCKET2_VERSION="0.6.7"
 
 #
 # --- socket2: z/OS-patched Rust crate source port (LOP cross-compile verified) ---
