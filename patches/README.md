@@ -20,3 +20,7 @@ cross rustc (Rust LOP->z/OS flow):
 Verified: cargo build for target s390x-ibm-zos with IBM cross rustc
 (GSA rustcross v186, 260610) - see the port buildenv (pure-mode
 cross-compile verification via the zopen Rust cross framework).
+
+## PR1.patch (regenerated 2026-12-28)
+Same z/OS support as before; regenerated to stay in sync with the
+rustlibc poll-constant fix (socket2's vendored libc carries it).
